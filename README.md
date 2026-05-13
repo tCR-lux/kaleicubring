@@ -3,7 +3,7 @@ raylib + libxmp demo with a chained 9-phase visual timeline.
 
 ## Layout
 
-    tracker_spiral/
+    kaleicubring/
     ├── config/params.toml
     ├── include/  (app.h params.h music.h timeline.h visuals.h box_scene.h fragments.h)
     ├── shaders/tunnel_timeline.fs

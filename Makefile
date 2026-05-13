@@ -2,7 +2,7 @@
 .PHONY: all build run clean test rebuild help
 
 BUILD_DIR := build
-BINARY    := $(BUILD_DIR)/tracker_spiral
+BINARY    := $(BUILD_DIR)/kaleicubring
 MODULE    ?=
 PARAMS    ?= config/params.toml
 
