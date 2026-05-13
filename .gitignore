@@ -44,6 +44,8 @@
 
 # Kernel Module Compile Results
 *.mod*
+*.xm*
+*.it*
 *.cmd
 .tmp_versions/
 modules.order
@@ -53,3 +55,5 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+build/

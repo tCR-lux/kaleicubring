@@ -1,0 +1,55 @@
+# tracker_spiral – runtime parameters
+
+[window]
+width       = 1280
+height      = 720
+target_fps  = 60
+title       = "tracker tunnel timeline"
+
+[audio]
+sample_rate = 48000
+
+[timeline]
+intro_cubes_duration    = 8.0
+tracker_start_duration  = 4.0
+marble_rotate_duration  = 8.0
+marble_worm_duration    = 8.0
+checker_rotate_duration = 8.0
+checker_worm_duration   = 8.0
+box_reveal_duration     = 6.0
+explosion_duration      = 10.0
+box_implode_duration    = 8.0
+
+[visuals]
+camera_orbit_speed = 0.18
+camera_height_amp  = 1.4
+camera_height_freq = 0.12
+camera_radius      = 10.0
+
+[tunnel]
+marble_spin    =  0.28
+checker_spin   = -0.34
+worm_amplitude =  1.0
+radial_breath  =  0.12
+
+[intro]
+strands          = 7
+cubes_per_strand = 56
+strand_radius    = 2.5
+strand_spread    = 0.22
+cube_base_size   = 0.14
+cube_pulse_amp   = 0.05
+
+[box]
+half_size         = 6.4
+panel_thickness   = 0.08
+panel_alpha_base  = 0.12
+panel_alpha_full  = 0.54
+implode_factor    = 0.85
+
+[fragments]
+count            = 56
+speed_base       = 2.2
+speed_spread     = 1.4
+spawn_delay_step = 0.035
+hit_boundary     = 5.6
